@@ -1,0 +1,46 @@
+{
+  "name": "CSE Reviewer",
+  "scope": "Civil Service Exam \u2014 Professional level only",
+  "generated": "2026-11-29",
+  "source": "Google Drive cs question bank, 109 JSON files; Professional only",
+  "method": {
+    "dedupe": "strict key: norm(question) + norm(passage) + norm(choices in order); first occurrence wins (alphabetical file order)",
+    "excluded": "missing/unresolvable answers, answer-text mismatches, <2 choices (incl. the 1,978 no-choice drills, saved separately), strict duplicates, extra copies in truly-conflicting answer groups (61 groups, 1 kept each); conflict_flagged rows kept when resolvable, counted as flagged_for_qa",
+    "mcq_ready_rule": "choices >= 2 and correct answer resolves to one of the choices"
+  },
+  "totals": {
+    "raw_professional": 10429,
+    "clean_mcq_total": 5259,
+    "per_area": {
+      "Verbal": 2536,
+      "Analytical": 749,
+      "Numerical": 1711,
+      "General Information": 263
+    },
+    "levels_at_100_per_level": {
+      "Verbal": 26,
+      "Analytical": 8,
+      "Numerical": 18,
+      "General Information": 3
+    },
+    "total_levels": 55,
+    "with_explanation": 2797,
+    "flagged_for_qa_in_launch_bank": 218,
+    "drills_saved_separately": 1961
+  },
+  "excluded_counts": {
+    "fewer_than_2_choices": 3201,
+    "missing_or_unresolvable_answer": 1074,
+    "strict_duplicate": 676,
+    "answer_text_mismatch": 19,
+    "conflicting_answer_extra_copy": 200
+  },
+  "conflicting_norm_groups_excluded": 61,
+  "unclassified_remaining": 0,
+  "files": {
+    "verbal.json": 2536,
+    "analytical.json": 749,
+    "numerical.json": 1711,
+    "general-information.json": 263
+  }
+}

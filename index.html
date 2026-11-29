@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSE Reviewer — Civil Service Professional Exam Reviewer</title>
+<meta name="description" content="Review like a public servant. Pass like one. 5,259 board-style questions for the Civil Service Professional exam.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#/">CSE <span>Reviewer</span></a>
+    <nav class="main">
+      <a href="#/" data-view="landing">Home</a>
+      <a href="#/dashboard" data-view="dashboard">Dashboard</a>
+      <a href="#/study" data-view="study">Study</a>
+      <a href="#/mock" data-view="mock">Mock Exam</a>
+      <a href="#/vault" data-view="vault">Question Vault</a>
+    </nav>
+    <div class="top-right">
+      <span class="xp-badge" title="Experience points">⭐ <span id="dash-xp-top">0</span> XP</span>
+      <button class="btn small ghost" id="theme-toggle">🌙 Dark mode</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<p id="data-note" class="notice hidden"></p>
+
+<!-- ============ LANDING ============ -->
+<section class="view" id="view-landing">
+  <div class="hero">
+    <div>
+      <p class="eyebrow">Civil Service Exam · Professional Level</p>
+      <h1>Review like a public servant.<br>Pass like one.</h1>
+      <p class="lead">A focused reviewer for the Career Service Professional exam. Real exam-style questions, timed mock exams, and a study plan that remembers what you keep missing.</p>
+      <p>
+        <a class="btn primary" href="#/dashboard">Start reviewing</a>
+        <a class="btn" href="#/mock">Take a mock exam</a>
+      </p>
+      <div class="grid cols4" style="margin-top:20px">
+        <div class="card"><div class="stat-num" id="stat-questions">5,259</div><div class="stat-label">exam-style questions</div></div>
+        <div class="card"><div class="stat-num" id="stat-levels">55</div><div class="stat-label">levels, 100 questions each</div></div>
+        <div class="card"><div class="stat-num" id="stat-areas">4</div><div class="stat-label">areas: Verbal, Analytical, Numerical, General Information</div></div>
+        <div class="card"><div class="stat-num" id="stat-explained">2,797</div><div class="stat-label">questions with explanations</div></div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Road to the exam</p>
+      <div class="countdown-num"><span class="countdown-days">105</span> days</div>
+      <p class="countdown-label">to the Professional exam · <span class="countdown-date">14 March 2027</span></p>
+      <p class="small muted">Exam date per CSC Examination Announcement No. 06, s. 2026. The countdown is set once when the page loads — it never counts up from 0.</p>
+      <hr style="border:none;border-top:1px solid var(--border);margin:16px 0">
+      <p><strong>Full mock:</strong> 170 items · 3h 10m · 80% to pass</p>
+      <p><strong>Quick mocks:</strong> 10, 20 or 50 items</p>
+      <p><strong>Progress:</strong> saved on this device (v1 prototype — no account needed)</p>
+    </div>
+  </div>
+
+  <h2>What's inside the question bank</h2>
+  <div class="grid cols4">
+    <div class="card"><h3>Verbal</h3><p class="stat-num" style="font-size:24px">2,536</p><p class="muted small" data-area-levels="Verbal">26 levels</p><p class="small">Vocabulary, grammar &amp; correct usage, sentence completion, paragraph organisation, reading comprehension, Filipino language.</p></div>
+    <div class="card"><h3>Analytical</h3><p class="stat-num" style="font-size:24px">749</p><p class="muted small" data-area-levels="Analytical">8 levels</p><p class="small">Word analogy, logical reasoning, logic games, clerical operations, data sufficiency.</p></div>
+    <div class="card"><h3>Numerical</h3><p class="stat-num" style="font-size:24px">1,711</p><p class="muted small" data-area-levels="Numerical">18 levels</p><p class="small">Number series, fractions &amp; percentages, algebra, word problems, age &amp; interest, permutation &amp; probability.</p></div>
+    <div class="card"><h3>General Information</h3><p class="stat-num" style="font-size:24px">263</p><p class="muted small" data-area-levels="General Information">3 levels</p><p class="small">Philippine Constitution &amp; R.A. 6713, Philippine history &amp; government, current events &amp; workers' benefits.</p></div>
+  </div>
+
+  <h2>Try a sample question</h2>
+  <div class="card" id="sample-box"><p class="muted">Loading sample question…</p></div>
+
+  <h2>How a session works</h2>
+  <div class="grid cols4">
+    <div class="card"><h3>1. Answer</h3><p class="muted small">Pick an area and a topic. Answer each question and see the correct answer right away.</p></div>
+    <div class="card"><h3>2. Rate</h3><p class="muted small">Rate the card Again / Hard / Good / Easy — only after you answer. Ratings never give XP on their own.</p></div>
+    <div class="card"><h3>3. Level up</h3><p class="muted small">XP, streaks and a daily goal keep you moving through 55 levels.</p></div>
+    <div class="card"><h3>4. Review</h3><p class="muted small">Weak spots are tracked by topic, so your next session targets what you miss most.</p></div>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <details><summary>Is this the official CSC reviewer?</summary><p>No. CSE Reviewer is an independent study tool and is not affiliated with the Civil Service Commission. Questions are compiled from published reviewers and practice materials; always check the official CSC announcements for exam dates and coverage.</p></details>
+  <details><summary>What is the passing mark?</summary><p>The Career Service Professional exam requires a rating of 80.00% or higher. Mock exams in this app use the same 80% mark.</p></details>
+  <details><summary>How long is the real exam?</summary><p>The Professional exam has 170 items in 3 hours and 10 minutes. The full mock in this app matches that format.</p></details>
+  <details><summary>Do I need an account?</summary><p>Not in this v1 prototype — your progress, XP, streak and mock history are saved in your browser on this device only. Accounts and cloud sync are planned for the production version.</p></details>
+  <details><summary>Some questions have no explanation. Why?</summary><p>2,797 of the 5,259 questions carry an explanation from their source. The rest show the correct answer only, and explanations are being added over time.</p></details>
+  <p class="small muted" style="margin-top:24px">CSE Reviewer v1 prototype · Professional level only · 5,259 questions · Built from the cleaned question bank in <code>data/</code>.</p>
+</section>
+
+<!-- ============ DASHBOARD ============ -->
+<section class="view" id="view-dashboard">
+  <p class="eyebrow">Dashboard</p>
+  <h1>Welcome back.</h1>
+  <div class="grid cols4">
+    <div class="card"><div class="stat-num"><span class="countdown-days">105</span></div><div class="stat-label">days to the exam · <span class="countdown-date">14 March 2027</span></div></div>
+    <div class="card"><div class="stat-num" id="dash-streak">0 days</div><div class="stat-label">study streak</div></div>
+    <div class="card"><div class="stat-num" id="dash-xp">0</div><div class="stat-label">XP earned</div></div>
+    <div class="card"><div class="stat-num" id="dash-total-q">5,259</div><div class="stat-label">questions in the bank</div></div>
+  </div>
+
+  <div class="grid cols2" style="margin-top:16px">
+    <div class="card">
+      <h3>Today's goal</h3>
+      <div class="progress-line"><span id="dash-goal-count">0 / 50</span><span>answered today</span></div>
+      <div class="bar"><div id="dash-goal-bar" style="width:0%"></div></div>
+      <div class="field-row"><div>
+        <label class="field" for="goal-select">Daily goal</label>
+        <select id="goal-select"><option value="20">20 questions</option><option value="30">30 questions</option><option value="50" selected>50 questions</option><option value="100">100 questions</option></select>
+      </div></div>
+    </div>
+    <div class="card">
+      <h3>Your progress</h3>
+      <div class="progress-line"><span id="dash-answered">Not started yet</span></div>
+      <div class="bar"><div id="dash-answered-bar" style="width:0%"></div></div>
+      <p class="small muted">Progress is saved on this device only in v1.</p>
+    </div>
+  </div>
+
+  <h2>Where you stand</h2>
+  <div class="grid cols2" id="area-progress"><p class="muted">Loading progress…</p></div>
+
+  <div class="grid cols2" style="margin-top:16px">
+    <div class="card"><h3>Next best move</h3><p id="next-move">—</p>
+      <p><a class="btn primary" href="#/study">Start a study session</a> <a class="btn" href="#/mock">Take a mock exam</a></p></div>
+    <div class="card"><h3>Your weak spots</h3><div id="weak-spots"><p class="muted">No weak spots yet.</p></div></div>
+  </div>
+
+  <h2>Recent mock exams</h2>
+  <div class="card"><table><tr><th>Date</th><th>Size</th><th>Score</th><th>Result</th></tr><tbody id="mock-history"><tr><td colspan="4" class="muted">No mock exams yet.</td></tr></tbody></table></div>
+  <p class="small muted" style="margin-top:16px">1,961 no-choice drill items are saved separately in <code>data/drills.json</code> for a future drill mode — they are not part of the 5,259 multiple-choice bank.</p>
+</section>
+
+<!-- ============ STUDY ============ -->
+<section class="view" id="view-study">
+  <p class="eyebrow">Study session</p>
+  <h1>Study</h1>
+  <div id="study-setup" class="card">
+    <div class="field-row">
+      <div><label class="field" for="study-area">Area</label>
+        <select id="study-area"><option value="Verbal">Verbal</option><option value="Analytical">Analytical</option><option value="Numerical">Numerical</option><option value="General Information">General Information</option></select></div>
+      <div><label class="field" for="study-topic">Topic</label><select id="study-topic"><option value="">All topics</option></select></div>
+      <div><label class="field" for="study-size">Session length</label>
+        <select id="study-size"><option value="10" selected>10 questions</option><option value="20">20 questions</option><option value="50">50 questions</option></select></div>
+    </div>
+    <button class="btn primary" id="start-study">Start session</button>
+    <div id="study-summary" style="margin-top:16px"></div>
+  </div>
+  <div id="study-player" class="hidden">
+    <div class="card">
+      <div class="progress-line"><span id="study-progress">Question 1</span><span id="study-count"></span></div>
+      <div class="bar"><div id="study-bar" style="width:0%"></div></div>
+      <div id="study-q" style="margin-top:16px"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MOCK ============ -->
+<section class="view" id="view-mock">
+  <p class="eyebrow">PRC-style mock exam · CSC format</p>
+  <h1>Mock Exam</h1>
+  <div id="mock-setup" class="card">
+    <p>Full mock: <strong>170 items · 3h 10m · 80% to pass</strong>, sampled proportionally from all four areas (Verbal 82, Numerical 55, Analytical 24, General Information 9). Quick mocks are mixed across all areas.</p>
+    <div class="field-row"><div>
+      <label class="field" for="mock-size">Mock size</label>
+      <select id="mock-size">
+        <option value="10">10 questions · 12 min</option>
+        <option value="20">20 questions · 25 min</option>
+        <option value="50" selected>50 questions · 60 min</option>
+        <option value="170">170 questions · 3h 10m (full mock)</option>
+      </select>
+    </div></div>
+    <button class="btn primary" id="start-mock">Start mock exam</button>
+  </div>
+  <div id="mock-player" class="hidden">
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div><span id="mock-progress">Question 1</span></div>
+        <div class="timer" id="mock-timer">--:--:--</div>
+      </div>
+      <div class="bar"><div id="mock-bar" style="width:0%"></div></div>
+      <div id="mock-q" style="margin-top:16px"></div>
+      <div style="display:flex;gap:8px;margin-top:16px;flex-wrap:wrap">
+        <button class="btn" id="mock-prev">Previous</button>
+        <button class="btn primary" id="mock-next">Next</button>
+        <button class="btn ghost" id="mock-submit">Submit exam</button>
+      </div>
+      <h3 style="margin-top:20px">Navigator</h3>
+      <div class="nav-grid" id="mock-nav"></div>
+      <p class="small muted">Unanswered questions count as wrong. The timer submits automatically at zero.</p>
+    </div>
+  </div>
+  <div id="mock-results" class="hidden"></div>
+</section>
+
+<!-- ============ VAULT ============ -->
+<section class="view" id="view-vault">
+  <p class="eyebrow">Question vault</p>
+  <h1>Search the bank</h1>
+  <div class="card">
+    <div class="field-row">
+      <div><label class="field" for="vault-search">Search</label><input type="search" id="vault-search" placeholder="e.g. number series, constitution, analogy…"></div>
+      <div><label class="field" for="vault-area">Area</label>
+        <select id="vault-area"><option value="">All areas</option><option>Verbal</option><option>Analytical</option><option>Numerical</option><option>General Information</option></select></div>
+    </div>
+    <p class="small muted" id="vault-count">Loading questions…</p>
+  </div>
+  <div id="vault-list"></div>
+  <p style="display:flex;gap:8px;align-items:center"><button class="btn" id="vault-prev">Previous</button><span id="vault-page" class="small muted">Page 1</span><button class="btn" id="vault-next">Next</button></p>
+</section>
+</main>
+
+<footer>
+  CSE Reviewer v1 prototype · Civil Service Professional · Not affiliated with the Civil Service Commission.
+  Exam date 14 March 2027, per CSC Examination Announcement No. 06, s. 2026.
+</footer>
+
+<script src="app.js"></script>
+<script>
+// keep the header XP badge in sync with the dashboard value
+const _obs = new MutationObserver(() => {
+  const d = document.getElementById("dash-xp");
+  if (d) document.getElementById("dash-xp-top").textContent = d.textContent;
+});
+_obs.observe(document.body, { subtree: true, characterData: true, childList: true });
+</script>
+</body>
+</html>
